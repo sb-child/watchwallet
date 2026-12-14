@@ -42,9 +42,10 @@
       [
         #align(horizon + left)[
           #v(2pt)
-          #text(name, size: 9pt)
-          #v(-8pt)
+          #text(name, size: 8pt)
+          #v(-7pt)
           #text(addr, font: "JetBrains Mono", size: 4.6pt, weight: 800)
+          #v(1pt)
         ]
       ],
     ),
@@ -86,8 +87,8 @@
       place(
         top + right,
         dy: -4pt,
-        dx: 1pt,
-        block(fill: rgb("#ffffffe9"), inset: 1pt)[
+        dx: -3pt,
+        block(fill: rgb("#ffffffff"), inset: 1pt)[
           #text(note, weight: "bold", size: 4.8pt)
         ],
       )
